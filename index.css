@@ -1,0 +1,708 @@
+
+/* ========================================
+   LOGIN PAGE
+======================================== */
+
+.login-page {
+    min-height: calc(100vh - 75px);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 50px 6%;
+
+    background: #ffffff;
+}
+
+
+/* ========================================
+   MAIN LOGIN CONTAINER
+======================================== */
+
+.login-container {
+    width: 100%;
+    max-width: 1100px;
+
+    min-height: 600px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    background: #f3f0f0;
+
+    border-radius: 24px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 15px 45px rgba(0, 0, 0, 0.12);
+}
+
+
+/* ========================================
+   LEFT CONTENT
+======================================== */
+
+.login-left {
+    padding: 70px 60px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    background: #f3f0f0;
+}
+
+
+.small-title {
+    font-size: 13px;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 20px;
+
+    color: #777;
+}
+
+
+.login-left h1 {
+    font-size: 48px;
+
+    line-height: 1.15;
+
+    font-weight: 500;
+
+    margin-bottom: 25px;
+
+    color: #222;
+}
+
+
+.login-left h1 span {
+    color: #a66f6f;
+}
+
+
+.description {
+    max-width: 400px;
+
+    line-height: 1.7;
+
+    color: #777;
+
+    font-size: 15px;
+}
+
+
+/* ========================================
+   CREATE ACCOUNT
+======================================== */
+
+.create-account {
+    margin-top: 70px;
+}
+
+
+.create-account p {
+    color: #777;
+
+    margin-bottom: 12px;
+}
+
+
+.create-account a {
+    color: #222;
+
+    text-decoration: none;
+
+    border-bottom: 1px solid #222;
+
+    padding-bottom: 5px;
+
+    font-size: 15px;
+}
+
+
+.create-account a i {
+    margin-left: 8px;
+}
+
+
+/* ========================================
+   RIGHT CONTENT
+======================================== */
+
+.login-right {
+    position: relative;
+
+    min-height: 600px;
+
+    overflow: hidden;
+}
+
+
+/* ========================================
+   LOGIN IMAGE
+======================================== */
+
+.login-image {
+    width: 100%;
+    height: 100%;
+
+    overflow: hidden;
+}
+
+
+.login-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+}
+
+
+/* ========================================
+   LOGIN BOX
+======================================== */
+
+.login-box {
+    position: absolute;
+
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    width: 330px;
+
+    padding: 30px;
+
+    background: #ffffff;
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 10px 35px rgba(0, 0, 0, 0.15);
+}
+
+
+/* ========================================
+   LOGIN BRAND
+======================================== */
+
+.login-brand {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    margin-bottom: 15px;
+}
+
+
+.login-brand i {
+    font-size: 20px;
+
+    color: #222;
+}
+
+
+.login-brand h2 {
+    margin: 0;
+
+    font-size: 20px;
+
+    color: #222;
+}
+
+
+/* ========================================
+   LOGIN HEADING
+======================================== */
+
+.login-box h2 {
+    font-size: 18px;
+
+    text-align: center;
+
+    margin-bottom: 8px;
+
+    color: #222;
+}
+
+
+.login-subtitle {
+    text-align: center;
+
+    font-size: 12px;
+
+    color: #888;
+
+    margin-bottom: 25px;
+}
+
+
+/* ========================================
+   INPUT
+======================================== */
+
+.login-input {
+    margin-bottom: 20px;
+}
+
+
+.login-input label {
+    display: block;
+
+    font-size: 12px;
+
+    margin-bottom: 7px;
+
+    color: #333;
+}
+
+
+.login-input > div {
+    display: flex;
+
+    align-items: center;
+
+    border-bottom: 1px solid #999;
+
+    padding: 5px 0;
+}
+
+
+.login-input i {
+    font-size: 13px;
+
+    color: #777;
+
+    margin-right: 10px;
+}
+
+
+.login-input input {
+    width: 100%;
+
+    border: none;
+
+    outline: none;
+
+    font-size: 13px;
+
+    padding: 5px 0;
+
+    background: transparent;
+}
+
+
+.login-input input::placeholder {
+    color: #aaa;
+}
+
+
+/* ========================================
+   INPUT FOCUS
+======================================== */
+
+.login-input > div:focus-within {
+    border-bottom: 1px solid #222;
+}
+
+
+.login-input > div:focus-within i {
+    color: #222;
+}
+
+
+/* ========================================
+   OPTIONS
+======================================== */
+
+.login-box .login-options {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    font-size: 11px;
+
+    margin: 15px 0 25px;
+}
+
+
+.login-box .login-options label {
+    display: flex;
+
+    align-items: center;
+
+    gap: 5px;
+
+    color: #555;
+}
+
+
+.login-box .login-options input {
+    cursor: pointer;
+}
+
+
+.login-box .login-options a {
+    color: #333;
+
+    text-decoration: none;
+}
+
+
+.login-box .login-options a:hover {
+    text-decoration: underline;
+}
+
+
+/* ========================================
+   LOGIN BUTTON
+======================================== */
+
+.login-box button {
+    width: 100%;
+
+    height: 45px;
+
+    border: none;
+
+    border-radius: 25px;
+
+    background: #222;
+
+    color: #ffffff;
+
+    font-size: 13px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+
+.login-box button i {
+    margin-left: 8px;
+}
+
+
+.login-box button:hover {
+    background: #444;
+
+    transform: translateY(-1px);
+}
+
+
+/* ========================================
+   SIGNUP LINK
+======================================== */
+
+.signup-link {
+    text-align: center;
+
+    margin-top: 22px;
+}
+
+
+.signup-link p {
+    font-size: 11px;
+
+    color: #777;
+
+    margin-bottom: 8px;
+}
+
+
+.signup-link a {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 6px;
+
+    color: #222;
+
+    font-size: 12px;
+
+    text-decoration: none;
+
+    font-weight: 500;
+}
+
+
+.signup-link a:hover {
+    text-decoration: underline;
+}
+
+
+/* ========================================
+   HEADER
+======================================== */
+
+.auth-header {
+    width: 100%;
+    height: 75px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 6%;
+
+    background: #ffffff;
+
+    border-bottom: 1px solid #eeeeee;
+
+    box-sizing: border-box;
+
+    position: relative;
+    z-index: 10px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+
+
+/* ========================================
+   BRAND / LOGO
+======================================== */
+
+.auth-header .brand a {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    text-decoration: none;
+
+    color: #222;
+}
+
+
+.auth-header .brand i {
+    font-size: 24px;
+
+    color: #222;
+}
+
+
+.auth-header .brand h1 {
+    margin: 0;
+
+    font-size: 22px;
+
+    font-weight: 600;
+
+    letter-spacing: 2px;
+
+    color: #222;
+}
+
+
+/* ========================================
+   NAVIGATION
+======================================== */
+
+.main-navigation {
+    display: flex;
+
+    align-items: center;
+
+    gap: 28px;
+}
+
+
+.main-navigation a {
+    width: 35px;
+    height: 35px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    text-decoration: none;
+
+    color: #555;
+
+    border-radius: 50%;
+
+    transition: all 0.3s ease;
+}
+
+
+.main-navigation a i {
+    font-size: 16px;
+
+    transition: all 0.3s ease;
+}
+
+
+/* ========================================
+   NAVIGATION HOVER
+======================================== */
+
+.main-navigation a:hover {
+    background: #f3f0f0;
+
+    color: #222;
+
+    transform: translateY(-2px);
+}
+
+
+.main-navigation a:hover i {
+    color: #a66f6f;
+}
+
+
+/* ========================================
+   FOOTER
+======================================== */
+
+.auth-footer {
+    width: 100%;
+
+    padding: 22px 6%;
+
+    background: #222;
+
+    text-align: center;
+
+    box-sizing: border-box;
+}
+
+
+.auth-footer p {
+    margin: 0;
+
+    color: #ffffff;
+
+    font-size: 12px;
+
+    letter-spacing: 0.5px;
+}
+
+/* ========================================
+   MOBILE - TABLET
+======================================== */
+
+@media (max-width: 800px) {
+
+    .login-page {
+        padding: 40px 5%;
+    }
+
+
+    .login-container {
+        grid-template-columns: 1fr;
+
+        min-height: auto;
+    }
+
+
+    .login-left {
+        padding: 50px 40px;
+    }
+
+
+    .login-left h1 {
+        font-size: 38px;
+    }
+
+
+    .login-right {
+        min-height: 550px;
+    }
+
+}
+
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 500px) {
+
+    .login-page {
+        padding: 25px 15px;
+    }
+
+
+    .login-container {
+        border-radius: 16px;
+    }
+
+
+    .login-left {
+        padding: 40px 25px;
+    }
+
+
+    .login-left h1 {
+        font-size: 32px;
+    }
+
+
+    .description {
+        font-size: 14px;
+    }
+
+
+    .create-account {
+        margin-top: 40px;
+    }
+
+
+    .login-right {
+        min-height: 520px;
+    }
+
+
+    .login-box {
+        width: calc(100% - 40px);
+
+        padding: 25px 22px;
+    }
+
+}
+
+
+/* ========================================
+   VERY SMALL SCREEN
+======================================== */
+
+@media (max-width: 350px) {
+
+    .login-left h1 {
+        font-size: 28px;
+    }
+
+
+    .login-box {
+        width: calc(100% - 25px);
+
+        padding: 22px 18px;
+    }
+
+
+    .login-box .login-options {
+        font-size: 10px;
+    }
+
+}
+

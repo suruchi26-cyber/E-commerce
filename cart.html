@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>VEDAN - My Cart</title>
+
+    <link rel="stylesheet" href="cart.css">
+</head>
+
+<body>
+
+
+<!-- ================= NAVBAR ================= -->
+
+<header class="main-header">
+
+    <!-- LOGO -->
+
+    <div class="brand">
+
+        <a href="home.html">
+
+            <i class="fa-solid fa-bag-shopping"></i>
+
+            VEDAN
+
+        </a>
+
+    </div>
+
+
+    <!-- SEARCH -->
+
+    <div class="search-box">
+
+        <input
+            type="text"
+            placeholder="Search products..."
+        >
+
+        <button>
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+        </button>
+
+    </div>
+
+
+    <!-- NAVIGATION -->
+
+    <nav class="main-navigation">
+
+        <a href="index.html" title="Login">
+
+            <i class="fa-solid fa-right-to-bracket"></i>
+        
+            <span>Login</span>
+        
+        </a>
+
+        <a href="home.html">
+
+            <i class="fa-solid fa-house"></i>
+
+            <span>Home</span>
+
+        </a>
+
+
+        <a href="products.html">
+
+            <i class="fa-solid fa-bag-shopping"></i>
+
+            <span>Products</span>
+
+        </a>
+
+
+        <a href="wishlist.html">
+
+            <i class="fa-regular fa-heart"></i>
+
+            <span>Wishlist</span>
+
+        </a>
+
+
+        <a href="cart.html" class="active">
+
+            <i class="fa-solid fa-cart-shopping"></i>
+
+            <span>Cart</span>
+
+            <b class="cart-count">3</b>
+
+        </a>
+        <a href="profile.html">
+
+            <i class="fa-regular fa-user"></i>
+
+            <span>Profile</span>
+
+        </a>
+
+    </nav>
+
+</header>
+
+
+
+<!-- ================= MAIN ================= -->
+
+<main class="cart-container">
+
+
+    <!-- ================= LEFT SIDE ================= -->
+
+    <section class="cart-left">
+
+
+        <!-- CART HEADING -->
+
+        <div class="cart-heading">
+
+            <div>
+
+                <h1>
+
+                    <i class="fa-solid fa-cart-shopping"></i>
+
+                    My Cart
+
+                </h1>
+
+                <p>3 items in your cart</p>
+
+            </div>
+            <a href="product.html" class="continue-shopping">
+                <i class="fa-solid fa-arrow-left">
+
+                 </i> Continue Shopping </a> </div>
+
+        <!-- ================= CART TABLE ================= -->
+
+        <div class="cart-table">
+
+
+            <!-- TABLE HEADER -->
+
+            <div class="cart-table-header">
+
+                <div>Product</div>
+
+                <div>Price</div>
+
+                <div>Quantity</div>
+
+                <div>Total</div>
+
+                <div>Action</div>
+
+            </div>
+
+
+
+            <!-- ================= PRODUCT 1 ================= -->
+
+            <div class="cart-product">
+
+
+                <div class="product-info">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1542291026-7eec264c27ff"
+                            alt="Premium Running Shoes">
+
+                    </div>
+
+
+                    <div>
+
+                        <h3>
+                            Premium Running Shoes
+                        </h3>
+
+                        <p>
+                            Shoes
+                        </p>
+
+                        <span class="stock">
+
+                            <i class="fa-solid fa-circle"></i>
+
+                            In Stock
+
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="product-price">
+
+                    <strong>
+                        ₹1,999.00
+                    </strong>
+
+                    <del>
+                        ₹2,499.00
+                    </del>
+
+                </div>
+
+
+                <div class="quantity">
+
+                    <button>−</button>
+
+                    <span>1</span>
+
+                    <button>+</button>
+
+                </div>
+
+
+                <div class="product-total">
+
+                    ₹1,999.00
+
+                </div>
+
+
+                <button class="delete-btn">
+
+                    <i class="fa-regular fa-trash-can"></i>
+
+                </button>
+
+            </div>
+
+
+
+            <!-- ================= PRODUCT 2 ================= -->
+
+            <div class="cart-product">
+
+
+                <div class="product-info">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1523275335684-37898b6baf30"
+                            alt="Classic Premium Watch">
+
+                    </div>
+
+
+                    <div>
+
+                        <h3>
+                            Classic Premium Watch
+                        </h3>
+
+                        <p>
+                            Accessories
+                        </p>
+
+                        <span class="stock">
+
+                            <i class="fa-solid fa-circle"></i>
+
+                            In Stock
+
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="product-price">
+
+                    <strong>
+                        ₹2,499.00
+                    </strong>
+
+                    <del>
+                        ₹2,999.00
+                    </del>
+
+                </div>
+
+
+                <div class="quantity">
+
+                    <button>−</button>
+
+                    <span>1</span>
+
+                    <button>+</button>
+
+                </div>
+
+
+                <div class="product-total">
+
+                    ₹2,499.00
+
+                </div>
+
+
+                <button class="delete-btn">
+
+                    <i class="fa-regular fa-trash-can"></i>
+
+                </button>
+
+            </div>
+
+
+
+            <!-- ================= PRODUCT 3 ================= -->
+
+            <div class="cart-product">
+
+
+                <div class="product-info">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e"
+                            alt="Wireless Headphones">
+
+                    </div>
+
+
+                    <div>
+
+                        <h3>
+                            Wireless Headphones
+                        </h3>
+
+                        <p>
+                            Electronics
+                        </p>
+
+                        <span class="stock">
+
+                            <i class="fa-solid fa-circle"></i>
+
+                            In Stock
+
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="product-price">
+
+                    <strong>
+                        ₹1,799.00
+                    </strong>
+
+                    <del>
+                        ₹2,399.00
+                    </del>
+
+                </div>
+
+
+                <div class="quantity">
+
+                    <button>−</button>
+
+                    <span>1</span>
+
+                    <button>+</button>
+
+                </div>
+
+
+                <div class="product-total">
+
+                    ₹1,799.00
+
+                </div>
+
+
+                <button class="delete-btn">
+
+                    <i class="fa-regular fa-trash-can"></i>
+
+                </button>
+
+            </div>
+
+
+        </div>
+
+
+
+        <!-- ================= CART ACTION ================= -->
+
+        <div class="cart-actions">
+
+            <button class="clear-cart">
+
+                <i class="fa-regular fa-trash-can"></i>
+
+                Clear Cart
+
+            </button>
+
+
+            <button class="wishlist-button">
+
+                <i class="fa-regular fa-heart"></i>
+
+                Move All to Wishlist
+
+            </button>
+
+        </div>
+
+
+    </section>
+
+
+
+    <!-- ================= RIGHT SIDE ================= -->
+
+    <aside class="order-summary">
+
+
+        <h2>
+            Order Summary
+        </h2>
+
+
+        <!-- SUBTOTAL -->
+
+        <div class="summary-row">
+
+            <span>
+                Subtotal
+            </span>
+
+            <strong>
+                ₹6,297.00
+            </strong>
+
+        </div>
+
+
+        <!-- DISCOUNT -->
+
+        <div class="summary-row">
+
+            <span>
+                Discount
+            </span>
+
+            <strong class="discount">
+                -₹1,101.00
+            </strong>
+
+        </div>
+
+
+        <!-- DELIVERY -->
+
+        <div class="summary-row">
+
+            <span>
+                Delivery
+            </span>
+
+            <strong class="free">
+                FREE
+            </strong>
+
+        </div>
+
+
+        <hr>
+
+
+        <!-- TOTAL -->
+
+        <div class="total-row">
+
+            <span>
+                Total
+            </span>
+
+            <strong>
+                ₹5,196.00
+            </strong>
+
+        </div>
+
+
+        <p class="tax-text">
+            (Inclusive of all taxes)
+        </p>
+
+
+
+        <!-- ================= COUPON ================= -->
+
+        <div class="coupon">
+
+            <h3>
+                Have a coupon code?
+            </h3>
+
+
+            <div class="coupon-box">
+
+                <input
+                    type="text"
+                    placeholder="Enter coupon code"
+                >
+
+                <button>
+                    Apply
+                </button>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- CHECKOUT -->
+
+        <a href="checkout.html"
+           class="checkout-button">
+
+            Proceed to Checkout
+
+            <i class="fa-solid fa-arrow-right"></i>
+
+        </a>
+
+
+        <!-- SECURE -->
+
+        <div class="secure">
+
+            <i class="fa-solid fa-lock"></i>
+
+            Secure & Safe Checkout
+
+        </div>
+
+
+    </aside>
+
+</main>
+
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="main-footer">
+
+
+    <!-- BRAND -->
+
+    <div class="footer-brand">
+
+        <h2>
+
+            <i class="fa-solid fa-bag-shopping"></i>
+
+            VEDAN
+
+        </h2>
+
+        <p>
+            Your everyday shopping destination.
+        </p>
+
+
+        <div class="social-icons">
+
+            <a href="#">
+                <i class="fa-brands fa-facebook-f"></i>
+            </a>
+
+            <a href="#">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+
+            <a href="#">
+                <i class="fa-brands fa-twitter"></i>
+            </a>
+
+            <a href="#">
+                <i class="fa-brands fa-youtube"></i>
+            </a>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- QUICK LINKS -->
+
+    <div class="footer-column">
+
+        <h3>
+            Quick Links
+        </h3>
+
+        <a href="home.html">Home</a>
+
+        <a href="products.html">Products</a>
+
+        <a href="wishlist.html">Wishlist</a>
+
+        <a href="orders.html">Orders</a>
+
+        <a href="contact.html">Contact Us</a>
+
+    </div>
+
+
+
+    <!-- CUSTOMER -->
+
+    <div class="footer-column">
+
+        <h3>
+            Customer
+        </h3>
+
+        <a href="profile.html">My Profile</a>
+
+        <a href="cart.html">My Cart</a>
+
+        <a href="orders.html">My Orders</a>
+
+        <a href="track.html">Track Order</a>
+
+        <a href="help.html">Help & Support</a>
+
+    </div>
+
+
+
+    <!-- POLICY -->
+
+    <div class="footer-column">
+
+        <h3>
+            Policy
+        </h3>
+
+        <a href="#">Privacy Policy</a>
+
+        <a href="#">Terms & Conditions</a>
+
+        <a href="#">Refund Policy</a>
+
+        <a href="#">Shipping Policy</a>
+
+    </div>
+
+
+
+    <!-- NEWSLETTER -->
+
+    <div class="footer-column">
+
+        <h3>
+            Newsletter
+        </h3>
+
+        <p>
+            Subscribe to get updates on new arrivals and offers.
+        </p>
+
+
+        <div class="newsletter">
+
+            <input
+                type="email"
+                placeholder="Enter your email">
+
+            <button>
+
+                <i class="fa-regular fa-paper-plane"></i>
+
+            </button>
+
+        </div>
+
+    </div>
+
+
+</footer>
+
+
+<!-- COPYRIGHT -->
+
+<div class="copyright">
+
+    © 2026 VEDAN. All Rights Reserved.
+
+</div>
+
+
+</body>
+</html>

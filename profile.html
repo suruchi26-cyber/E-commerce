@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>VEDAN - My Profile</title>
+
+    <link rel="stylesheet" href="profile.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+
+<!-- =====================================================
+HEADER
+===================================================== -->
+
+<header class="main-header">
+
+    <!-- LOGO -->
+
+    <div class="brand">
+
+        <a href="index.html" title="Login">
+
+            <i class="fa-solid fa-right-to-bracket"></i>
+        
+            <span>Login</span>
+        
+        </a>
+
+        <a href="home.html">
+
+            <i class="fa-solid fa-bag-shopping"></i>
+
+            <span>VEDAN</span>
+
+        </a>
+
+    </div>
+
+
+    <!-- SEARCH -->
+
+    <div class="search-box">
+
+        <input
+            type="search"
+            placeholder="Search products..."
+        >
+
+        <button type="button">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+        </button>
+
+    </div>
+
+
+    <!-- NAVIGATION -->
+
+    <nav class="main-navigation">
+
+        <a href="home.html" title="Home">
+
+            <i class="fa-solid fa-house"></i>
+
+            <span>Home</span>
+
+        </a>
+
+
+        <a href="product.html" title="Products">
+
+            <i class="fa-solid fa-bag-shopping"></i>
+
+            <span>Products</span>
+
+        </a>
+
+
+        <a href="wishlist.html" title="Wishlist">
+
+            <i class="fa-solid fa-heart"></i>
+
+            <span>Wishlist</span>
+
+        </a>
+
+
+        <a href="cart.html" title="Cart">
+
+            <i class="fa-solid fa-cart-shopping"></i>
+
+            <span>Cart</span>
+
+        </a>
+
+        <a href="profile.html"
+           class="active"
+           title="Profile">
+
+            <i class="fa-solid fa-user"></i>
+
+            <span>Profile</span>
+
+        </a>
+
+    </nav>
+
+</header>
+
+
+
+<!-- =====================================================
+PROFILE PAGE
+===================================================== -->
+
+<main class="profile-page">
+
+
+    <!-- PAGE HEADING -->
+
+    <section class="profile-heading">
+
+        <p>MY ACCOUNT</p>
+
+        <h1>My Profile</h1>
+
+        <span>
+            Manage your personal information and orders.
+        </span>
+
+    </section>
+
+
+
+    <!-- =================================================
+    PROFILE TOP
+    ================================================= -->
+
+    <section class="profile-top">
+
+
+        <!-- PROFILE CARD -->
+
+        <div class="profile-card">
+
+            <div class="profile-avatar">
+
+                <i class="fa-solid fa-user"></i>
+
+            </div>
+
+
+            <div class="profile-info">
+
+                <h2>Suruchi Kumari</h2>
+
+                <p>
+                    <i class="fa-solid fa-envelope"></i>
+                    suruchi@example.com
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-phone"></i>
+                    +91 98765 43210
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-location-dot"></i>
+                    Pune, Maharashtra
+                </p>
+
+            </div>
+
+
+            <a href="#"
+               class="edit-profile">
+
+                <i class="fa-solid fa-pen"></i>
+
+                Edit Profile
+
+            </a>
+
+        </div>
+
+
+
+        <!-- ACCOUNT STATUS -->
+
+        <div class="account-card">
+
+            <div class="account-title">
+
+                <i class="fa-solid fa-circle-check"></i>
+
+                <h3>Account Status</h3>
+
+            </div>
+
+
+            <p class="status-active">
+                Active Account
+            </p>
+
+
+            <p>
+                Member since 2026
+            </p>
+
+
+            <a href="#">
+                Manage Account →
+            </a>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =================================================
+    ORDER STATISTICS
+    ================================================= -->
+
+    <section class="order-statistics">
+
+
+        <div class="stat-card">
+
+            <div class="stat-icon">
+
+                <i class="fa-solid fa-box"></i>
+
+            </div>
+
+            <div>
+
+                <span>Total Orders</span>
+
+                <strong>12</strong>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="stat-card">
+
+            <div class="stat-icon">
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+            </div>
+
+            <div>
+
+                <span>Items Ordered</span>
+
+                <strong>18</strong>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="stat-card">
+
+            <div class="stat-icon">
+
+                <i class="fa-solid fa-indian-rupee-sign"></i>
+
+            </div>
+
+            <div>
+
+                <span>Total Spent</span>
+
+                <strong>₹24,590</strong>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="stat-card">
+
+            <div class="stat-icon">
+
+                <i class="fa-solid fa-heart"></i>
+
+            </div>
+
+            <div>
+
+                <span>Wishlist</span>
+
+                <strong>8</strong>
+
+            </div>
+
+        </div>
+
+
+    </section>
+
+
+
+    <!-- =================================================
+    RECENT ORDERS
+    ================================================= -->
+
+    <section class="recent-orders">
+
+
+        <div class="section-title">
+
+            <div>
+
+                <p>SHOPPING ACTIVITY</p>
+
+                <h2>Recent Orders</h2>
+
+        </div>
+
+
+
+        <!-- ORDER 1 -->
+
+        <article class="order-card">
+
+
+            <div class="order-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1542291026-7eec264c27ff"
+                    alt="Running Shoes"
+                >
+
+            </div>
+
+
+            <div class="order-details">
+
+                <p class="order-number">
+                    Order #VED10245
+                </p>
+
+                <h3>
+                    Premium Running Shoes
+                </h3>
+
+                <p>
+                    Ordered on 05 August 2026
+                </p>
+
+                <span class="delivered">
+                    Delivered
+                </span>
+
+            </div>
+
+
+            <div class="order-price">
+
+                <strong>₹1,999</strong>
+
+                <span>
+                    Qty: 1
+                </span>
+
+            </div>
+
+
+        </article>
+
+
+
+        <!-- ORDER 2 -->
+
+        <article class="order-card">
+
+
+            <div class="order-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1523275335684-37898b6baf30"
+                    alt="Premium Watch"
+                >
+
+            </div>
+
+
+            <div class="order-details">
+
+                <p class="order-number">
+                    Order #VED10244
+                </p>
+
+                <h3>
+                    Classic Premium Watch
+                </h3>
+
+                <p>
+                    Ordered on 02 August 2026
+                </p>
+
+                <span class="shipped">
+                    Shipped
+                </span>
+
+            </div>
+
+
+            <div class="order-price">
+
+                <strong>₹2,499</strong>
+
+                <span>
+                    Qty: 1
+                </span>
+
+            </div>
+
+
+
+        </article>
+
+
+
+        <!-- ORDER 3 -->
+
+        <article class="order-card">
+
+
+            <div class="order-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e"
+                    alt="Wireless Headphones"
+                >
+
+            </div>
+
+
+            <div class="order-details">
+
+                <p class="order-number">
+                    Order #VED10243
+                </p>
+
+                <h3>
+                    Wireless Headphones
+                </h3>
+
+                <p>
+                    Ordered on 28 July 2026
+                </p>
+
+                <span class="delivered">
+                    Delivered
+                </span>
+
+            </div>
+
+
+            <div class="order-price">
+
+                <strong>₹1,799</strong>
+
+                <span>
+                    Qty: 1
+                </span>
+
+            </div>
+
+
+
+
+        </article>
+
+
+    </section>
+
+
+
+    <!-- =================================================
+    PERSONAL INFORMATION
+    ================================================= -->
+
+    <section class="personal-section">
+
+
+        <div class="section-title">
+
+            <div>
+
+                <p>ACCOUNT DETAILS</p>
+
+                <h2>Personal Information</h2>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="personal-grid">
+
+
+            <div class="info-box">
+
+                <span>Full Name</span>
+
+                <strong>
+                    Suruchi Kumari
+                </strong>
+
+            </div>
+
+
+            <div class="info-box">
+
+                <span>Email Address</span>
+
+                <strong>
+                    suruchi@example.com
+                </strong>
+
+            </div>
+
+
+            <div class="info-box">
+
+                <span>Phone Number</span>
+
+                <strong>
+                    +91 98765 43210
+                </strong>
+
+            </div>
+
+
+            <div class="info-box">
+
+                <span>Location</span>
+
+                <strong>
+                    Pune, Maharashtra
+                </strong>
+
+            </div>
+
+
+        </div>
+
+
+    </section>
+
+
+
+    <!-- =================================================
+    QUICK ACTIONS
+    ================================================= -->
+
+    <section class="quick-actions">
+
+        <a href="wishlist.html"
+           class="action-card">
+
+            <i class="fa-solid fa-heart"></i>
+
+            <div>
+
+                <h3>My Wishlist</h3>
+
+                <p>
+                    View your saved products
+                </p>
+
+            </div>
+
+            <i class="fa-solid fa-chevron-right"></i>
+
+        </a>
+
+
+
+        <a href="cart.html"
+           class="action-card">
+
+            <i class="fa-solid fa-cart-shopping"></i>
+
+            <div>
+
+                <h3>My Cart</h3>
+
+                <p>
+                    Check products in your cart
+                </p>
+
+            </div>
+
+            <i class="fa-solid fa-chevron-right"></i>
+
+        </a>
+
+
+    </section>
+
+
+</main>
+
+
+
+<!-- =====================================================
+FOOTER
+===================================================== -->
+
+<footer class="main-footer">
+
+
+    <div class="footer-brand">
+
+        <h2>
+
+            <i class="fa-solid fa-bag-shopping"></i>
+
+            VEDAN
+
+        </h2>
+
+        <p>
+            Your everyday shopping destination.
+        </p>
+
+    </div>
+
+
+
+    <div class="footer-links">
+
+        <h3>Quick Links</h3>
+
+        <a href="home.html">Home</a>
+
+        <a href="product.html">Products</a>
+
+        <a href="wishlist.html">Wishlist</a>
+
+        <a href="orders.html">Orders</a>
+
+    </div>
+
+
+
+    <div class="footer-links">
+
+        <h3>Customer</h3>
+
+        <a href="profile.html">My Profile</a>
+
+        <a href="cart.html">My Cart</a>
+
+        <a href="orders.html">My Orders</a>
+
+        <a href="signup.html">Create Account</a>
+
+    </div>
+
+
+
+    <div class="footer-links">
+
+        <h3>Follow Us</h3>
+
+        <div class="social-icons">
+
+            <a href="#" title="Instagram">
+
+                <i class="fa-brands fa-instagram"></i>
+
+            </a>
+
+            <a href="#" title="Facebook">
+
+                <i class="fa-brands fa-facebook"></i>
+
+            </a>
+
+            <a href="#" title="Twitter">
+
+                <i class="fa-brands fa-twitter"></i>
+
+            </a>
+
+        </div>
+
+    </div>
+
+
+</footer>
+
+
+
+<!-- COPYRIGHT -->
+
+<div class="copyright">
+
+    © 2026 VEDAN. All Rights Reserved.
+
+</div>
+
+
+</body>
+
+</html>
